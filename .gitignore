@@ -1,0 +1,41 @@
+# Built files and build artifacts
+*.iml
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Gradle & Build Directories
+.gradle/
+/build/
+/*/build/
+.kotlin/
+
+# Native build artifacts
+.externalNativeBuild/
+.cxx/
+
+# Android Studio & IDE files
+/.idea/
+/*.iml
+*.iws
+*.ipr
+*.swp
+*~
+captures/
+.navigation/
+
+# Local configuration & environment
+/local.properties
+/signing.properties
+/keystore.properties
+
+# Key files & certificates
+*.keystore
+*.jks
+
+# Tool & OS specific files
+.DS_Store
+Thumbs.db
+.freebuff/
